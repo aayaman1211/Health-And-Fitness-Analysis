@@ -1,0 +1,101 @@
+Age Group,Gender,Employment Status,Height (cm),Weight (kg),Sleep Hours,Stress Level,Exercise Frequency (per week),Physical Activities,Workout Duration (mins),Fruits & Vegetables Frequency,Water Intake (liters/day),Diet Plan,Meals per Day,Chronic Conditions,Health Check-up Frequency,Uses Fitness App/Device,Fitness App/Device,Main Fitness Goal,Biggest Challenge,BMI
+18–24,Female,Student,199,110,<5,Very high,Never,Walking,30–60,Rarely,1–2,Other,3,Heart disease,Only when sick,No,Apple Watch,Lose weight,Other,22.50692521
+18–24,Prefer not to say,Employed full-time,165,116,>8,Moderate,5 or more times,Walking,30–60,Rarely,1–2,Vegan,3,Hypertension,Annually,No,MyFitnessPal,Improve stamina,Motivation,18.5178041
+Under 18,Non-binary,Retired,161,70,7–8,Very high,1–2 times,None,30–60,Rarely,1–2,Vegetarian,More than 3,Diabetes,Annually,Yes,Fitbit,Maintain fitness,Resources,37.33333333
+35–44,Male,Unemployed,166,91,5–6,Very high,1–2 times,Cycling,>60,Rarely,1–2,Vegan,2,Hypertension,Never,No,Samsung Health,Reduce stress,Resources,20.23950076
+18–24,Male,Employed full-time,175,67,<5,Low,5 or more times,Cycling,30–60,Sometimes,>3,Vegan,3,Other,Annually,Yes,Other,Other,Time,21.5349084
+55+,Prefer not to say,Retired,177,70,<5,Low,3–4 times,Gym workouts,>60,Rarely,1–2,Paleo,3,Diabetes,Only when sick,No,Apple Watch,Maintain fitness,Knowledge,14.66870572
+25–34,Male,Retired,156,64,<5,Moderate,Never,Cycling,>60,Rarely,<1,Vegetarian,More than 3,None,Never,No,Apple Watch,Improve stamina,Other,27.58020032
+45–54,Male,Student,151,69,7–8,Very high,5 or more times,Team sports,>60,Sometimes,1–2,Paleo,2,Heart disease,Every few years,No,Fitbit,Lose weight,Time,15.88696593
+25–34,Prefer not to say,Retired,151,120,<5,Very high,5 or more times,Walking,<30,Rarely,1–2,Other,More than 3,Hypertension,Only when sick,Yes,Apple Watch,Other,Resources,26.39797739
+45–54,Prefer not to say,Retired,196,95,7–8,Very high,1–2 times,Yoga/Pilates,30–60,Rarely,>3,Paleo,More than 3,Heart disease,Annually,Yes,Samsung Health,Other,Other,21.10070528
+25–34,Prefer not to say,Retired,186,90,>8,High,3–4 times,Yoga/Pilates,30–60,Sometimes,2–3,Other,1,None,Every few years,No,MyFitnessPal,Maintain fitness,Other,26.29757785
+35–44,Prefer not to say,Retired,187,94,<5,Moderate,Never,Running,>60,Daily,2–3,Other,1,Other,Annually,No,Fitbit,Improve stamina,Other,35.3795777
+35–44,Non-binary,Student,166,81,>8,Moderate,1–2 times,Cycling,<30,Rarely,<1,Paleo,3,Asthma,Only when sick,Yes,Apple Watch,Other,Time,41.66483926
+18–24,Female,Unemployed,174,61,5–6,Moderate,5 or more times,Cycling,>60,Rarely,>3,Vegan,3,None,Never,Yes,MyFitnessPal,Maintain fitness,Resources,24.609375
+18–24,Male,Employed full-time,160,98,<5,Low,1–2 times,None,30–60,Rarely,1–2,No,1,Heart disease,Only when sick,Yes,Fitbit,Build muscle,Time,18.39067451
+35–44,Prefer not to say,Employed part-time,182,90,5–6,Low,Never,Gym workouts,>60,Sometimes,<1,Vegan,3,Heart disease,Never,Yes,Fitbit,Reduce stress,Other,14.01241099
+25–34,Prefer not to say,Employed full-time,186,60,>8,Moderate,Never,None,<30,Sometimes,1–2,Other,1,Asthma,Never,Yes,Fitbit,Reduce stress,Time,18.51354176
+25–34,Prefer not to say,Student,163,107,<5,High,5 or more times,Cycling,30–60,Rarely,>3,Vegetarian,2,Hypertension,Only when sick,No,MyFitnessPal,Lose weight,Other,20.58966513
+25–34,Non-binary,Unemployed,184,85,7–8,Very high,5 or more times,None,30–60,Daily,2–3,Vegetarian,1,Heart disease,Only when sick,No,Fitbit,Build muscle,Motivation,25.68007405
+25–34,Non-binary,Employed part-time,192,100,>8,Low,1–2 times,Yoga/Pilates,<30,Sometimes,2–3,No,2,Asthma,Never,Yes,MyFitnessPal,Improve stamina,Knowledge,23.66524436
+45–54,Male,Employed full-time,163,109,>8,Very high,Never,Cycling,30–60,Daily,1–2,Vegan,More than 3,Asthma,Every few years,No,MyFitnessPal,Build muscle,Time,20.28650791
+35–44,Prefer not to say,Student,174,69,>8,High,3–4 times,Yoga/Pilates,<30,Rarely,<1,No,More than 3,Diabetes,Never,Yes,MyFitnessPal,Maintain fitness,Other,18.59012493
+18–24,Non-binary,Retired,160,99,5–6,Low,5 or more times,Walking,>60,Rarely,<1,No,1,Asthma,Every few years,Yes,Apple Watch,Other,Knowledge,14.52737603
+55+,Female,Employed part-time,172,103,<5,Moderate,5 or more times,Walking,<30,Sometimes,1–2,Paleo,More than 3,Asthma,Only when sick,Yes,Samsung Health,Build muscle,Other,14.6316701
+25–34,Prefer not to say,Unemployed,161,75,<5,Moderate,Never,Team sports,<30,Rarely,<1,Vegan,More than 3,Heart disease,Never,Yes,Other,Improve stamina,Knowledge,24.30724356
+18–24,Male,Employed part-time,164,63,7–8,High,Never,Running,30–60,Rarely,2–3,No,More than 3,Diabetes,Never,Yes,Apple Watch,Improve stamina,Motivation,16.90617075
+Under 18,Non-binary,Unemployed,185,59,5–6,Moderate,1–2 times,Team sports,30–60,Daily,2–3,No,3,Heart disease,Only when sick,Yes,Other,Improve stamina,Other,23.38868656
+45–54,Non-binary,Unemployed,192,73,7–8,Moderate,5 or more times,Gym workouts,30–60,Daily,1–2,Vegetarian,3,Heart disease,Never,No,Other,Build muscle,Motivation,33.46222487
+Under 18,Male,Student,155,76,7–8,Low,5 or more times,Yoga/Pilates,>60,Sometimes,<1,Other,1,Diabetes,Never,No,Apple Watch,Reduce stress,Motivation,24.34380949
+35–44,Female,Retired,189,103,7–8,High,Never,None,>60,Daily,1–2,Keto,More than 3,Asthma,Annually,No,Apple Watch,Build muscle,Resources,33.74945565
+45–54,Male,Self-employed,188,68,>8,Low,1–2 times,Running,30–60,Daily,<1,Vegan,1,Asthma,Never,No,Apple Watch,Build muscle,Time,24.45606342
+35–44,Male,Employed part-time,168,93,>8,High,3–4 times,Cycling,>60,Daily,>3,Other,3,None,Never,Yes,Samsung Health,Improve stamina,Time,22.09317005
+35–44,Female,Student,187,84,7–8,Very high,3–4 times,Cycling,<30,Daily,2–3,No,3,Asthma,Every few years,No,MyFitnessPal,Improve stamina,Other,38.01956512
+55+,Prefer not to say,Unemployed,193,71,7–8,Very high,5 or more times,Cycling,30–60,Sometimes,1–2,Paleo,3,Asthma,Never,No,Samsung Health,Build muscle,Resources,28.08433211
+45–54,Non-binary,Unemployed,200,108,7–8,High,Never,Walking,<30,Rarely,2–3,No,2,Hypertension,Never,No,Samsung Health,Reduce stress,Motivation,19.23356075
+18–24,Male,Self-employed,187,89,7–8,High,Never,Team sports,>60,Rarely,1–2,Vegan,2,Diabetes,Every few years,Yes,Samsung Health,Other,Motivation,27.68877813
+Under 18,Prefer not to say,Student,174,109,7–8,Moderate,Never,None,>60,Rarely,>3,Vegan,More than 3,Hypertension,Never,Yes,Samsung Health,Build muscle,Other,33.02366091
+55+,Male,Student,179,94,5–6,Very high,5 or more times,Team sports,>60,Daily,1–2,No,1,Asthma,Every few years,No,Other,Reduce stress,Resources,23.10843458
+18–24,Prefer not to say,Student,177,52,>8,Moderate,5 or more times,Gym workouts,30–60,Sometimes,>3,Keto,More than 3,Diabetes,Only when sick,Yes,Other,Lose weight,Time,30.40529253
+25–34,Female,Unemployed,152,64,5–6,Very high,5 or more times,Yoga/Pilates,<30,Rarely,>3,Vegetarian,2,None,Only when sick,Yes,Other,Improve stamina,Other,31.20256367
+45–54,Prefer not to say,Retired,173,72,5–6,Low,3–4 times,None,<30,Rarely,1–2,Vegan,1,Diabetes,Never,Yes,MyFitnessPal,Improve stamina,Motivation,25.97867957
+35–44,Prefer not to say,Employed part-time,172,104,<5,High,Never,Cycling,>60,Rarely,<1,Other,3,Asthma,Annually,No,Apple Watch,Build muscle,Other,38.29344433
+Under 18,Female,Self-employed,194,109,>8,High,3–4 times,Running,>60,Rarely,>3,Paleo,More than 3,Heart disease,Never,Yes,Fitbit,Build muscle,Time,26.75321258
+25–34,Male,Retired,199,119,7–8,Low,3–4 times,None,>60,Sometimes,>3,Vegetarian,More than 3,Other,Annually,Yes,Fitbit,Other,Other,26.6727633
+18–24,Female,Retired,155,106,5–6,Moderate,3–4 times,Cycling,<30,Rarely,2–3,No,1,None,Annually,Yes,Samsung Health,Lose weight,Motivation,31.25
+18–24,Non-binary,Employed full-time,186,116,5–6,Low,5 or more times,Cycling,<30,Sometimes,1–2,Other,More than 3,Hypertension,Every few years,Yes,Other,Build muscle,Resources,15.21092482
+55+,Prefer not to say,Self-employed,158,111,5–6,High,1–2 times,Walking,<30,Daily,2–3,Paleo,3,None,Annually,Yes,Other,Build muscle,Resources,19.10009183
+55+,Prefer not to say,Employed full-time,153,78,<5,Very high,5 or more times,Gym workouts,<30,Sometimes,<1,Vegetarian,More than 3,Diabetes,Never,No,Fitbit,Other,Knowledge,28.7037037
+45–54,Non-binary,Retired,164,90,5–6,Low,1–2 times,Gym workouts,>60,Daily,>3,Keto,1,Heart disease,Annually,Yes,Other,Improve stamina,Time,30.859375
+35–44,Non-binary,Employed part-time,160,105,<5,Low,Never,Gym workouts,>60,Daily,<1,Vegan,3,Asthma,Never,No,Fitbit,Build muscle,Other,35.26170799
+45–54,Male,Retired,164,107,7–8,Low,5 or more times,Cycling,<30,Rarely,<1,Other,2,Hypertension,Never,Yes,Apple Watch,Other,Other,22.50692521
+25–34,Non-binary,Unemployed,191,93,5–6,Very high,Never,Walking,<30,Daily,1–2,Paleo,1,Hypertension,Every few years,No,Fitbit,Maintain fitness,Knowledge,18.5178041
+25–34,Prefer not to say,Student,155,100,>8,Low,Never,Team sports,<30,Daily,1–2,Vegetarian,1,Hypertension,Annually,Yes,MyFitnessPal,Improve stamina,Time,37.33333333
+Under 18,Non-binary,Unemployed,187,94,>8,High,5 or more times,Running,>60,Rarely,<1,Other,2,Diabetes,Annually,Yes,Other,Other,Other,20.23950076
+18–24,Non-binary,Retired,164,74,>8,Very high,5 or more times,Gym workouts,>60,Sometimes,<1,No,2,Diabetes,Never,No,Apple Watch,Build muscle,Time,21.5349084
+55+,Male,Employed part-time,178,69,5–6,Moderate,3–4 times,Cycling,<30,Sometimes,1–2,Paleo,3,Heart disease,Every few years,Yes,Samsung Health,Maintain fitness,Resources,14.66870572
+35–44,Prefer not to say,Employed full-time,194,52,<5,High,Never,None,<30,Daily,<1,Vegan,3,Hypertension,Every few years,Yes,Other,Maintain fitness,Time,27.58020032
+18–24,Non-binary,Retired,186,59,>8,Very high,1–2 times,Team sports,<30,Rarely,>3,No,2,Hypertension,Never,No,Other,Maintain fitness,Time,15.88696593
+45–54,Female,Self-employed,175,56,<5,Very high,5 or more times,Team sports,>60,Rarely,<1,Keto,1,Asthma,Only when sick,Yes,Samsung Health,Reduce stress,Knowledge,26.39797739
+Under 18,Non-binary,Self-employed,158,100,7–8,Moderate,5 or more times,None,30–60,Sometimes,1–2,Paleo,More than 3,Heart disease,Annually,No,Apple Watch,Lose weight,Motivation,21.10070528
+25–34,Female,Self-employed,170,50,<5,Moderate,1–2 times,None,30–60,Sometimes,2–3,Other,More than 3,Heart disease,Only when sick,Yes,Fitbit,Other,Resources,26.29757785
+35–44,Male,Self-employed,165,112,7–8,Low,1–2 times,Running,>60,Rarely,2–3,Keto,3,Hypertension,Every few years,No,MyFitnessPal,Reduce stress,Resources,35.3795777
+18–24,Female,Employed part-time,192,119,5–6,Low,1–2 times,Team sports,<30,Sometimes,1–2,Paleo,2,Other,Annually,Yes,Other,Reduce stress,Motivation,41.66483926
+45–54,Prefer not to say,Retired,160,118,<5,High,5 or more times,None,<30,Sometimes,>3,Paleo,3,Asthma,Annually,No,Fitbit,Lose weight,Other,24.609375
+18–24,Male,Employed full-time,198,111,<5,Very high,3–4 times,None,>60,Sometimes,2–3,Vegetarian,2,Heart disease,Annually,Yes,MyFitnessPal,Reduce stress,Knowledge,18.39067451
+25–34,Prefer not to say,Student,158,81,7–8,High,3–4 times,Cycling,>60,Daily,<1,Vegetarian,2,Diabetes,Annually,No,Fitbit,Improve stamina,Motivation,14.01241099
+25–34,Male,Employed part-time,176,68,5–6,Low,1–2 times,Cycling,>60,Rarely,2–3,Keto,1,Asthma,Never,Yes,Fitbit,Maintain fitness,Other,18.51354176
+35–44,Prefer not to say,Retired,183,62,5–6,Moderate,5 or more times,Team sports,<30,Sometimes,1–2,Other,More than 3,Asthma,Never,Yes,Fitbit,Maintain fitness,Resources,20.58966513
+55+,Female,Student,160,114,>8,High,5 or more times,Gym workouts,>60,Rarely,<1,No,More than 3,Asthma,Only when sick,Yes,MyFitnessPal,Other,Knowledge,25.68007405
+55+,Non-binary,Employed full-time,173,101,>8,High,1–2 times,Cycling,<30,Daily,<1,Vegetarian,1,None,Never,Yes,Samsung Health,Reduce stress,Knowledge,23.66524436
+18–24,Male,Student,180,98,>8,Moderate,5 or more times,None,30–60,Rarely,2–3,Vegan,1,Hypertension,Only when sick,No,Samsung Health,Maintain fitness,Other,20.28650791
+35–44,Male,Employed full-time,193,83,>8,High,3–4 times,Walking,30–60,Rarely,<1,Vegetarian,2,Hypertension,Never,Yes,Apple Watch,Other,Knowledge,18.59012493
+18–24,Non-binary,Retired,196,82,7–8,Moderate,5 or more times,Walking,30–60,Rarely,>3,Vegan,2,Asthma,Never,No,Samsung Health,Maintain fitness,Time,14.52737603
+18–24,Prefer not to say,Employed part-time,185,114,>8,High,3–4 times,Walking,>60,Daily,1–2,Vegetarian,2,None,Annually,Yes,Other,Maintain fitness,Motivation,14.6316701
+Under 18,Prefer not to say,Self-employed,157,110,7–8,High,3–4 times,Walking,>60,Daily,2–3,Paleo,2,Other,Never,No,Other,Reduce stress,Knowledge,24.30724356
+Under 18,Prefer not to say,Employed full-time,161,80,>8,Very high,5 or more times,Team sports,<30,Sometimes,1–2,Paleo,2,Diabetes,Only when sick,No,Other,Reduce stress,Other,16.90617075
+45–54,Prefer not to say,Retired,169,81,7–8,Very high,5 or more times,Cycling,>60,Daily,<1,Keto,1,Other,Annually,No,Samsung Health,Other,Resources,23.38868656
+55+,Female,Student,166,98,5–6,Moderate,5 or more times,Yoga/Pilates,30–60,Sometimes,2–3,Keto,2,Other,Never,Yes,MyFitnessPal,Maintain fitness,Time,33.46222487
+Under 18,Female,Student,199,68,<5,Low,3–4 times,None,30–60,Daily,<1,Other,3,Diabetes,Annually,Yes,Fitbit,Maintain fitness,Other,24.34380949
+55+,Female,Employed full-time,168,75,7–8,Very high,3–4 times,None,30–60,Daily,<1,Keto,3,Heart disease,Never,Yes,Apple Watch,Lose weight,Resources,33.74945565
+35–44,Male,Unemployed,181,51,7–8,Moderate,1–2 times,Team sports,30–60,Daily,<1,Keto,3,Hypertension,Only when sick,Yes,Samsung Health,Lose weight,Resources,24.45606342
+45–54,Male,Employed full-time,199,73,<5,Very high,3–4 times,Team sports,30–60,Daily,<1,Vegan,2,Asthma,Every few years,No,Other,Other,Motivation,22.09317005
+Under 18,Non-binary,Employed part-time,162,84,5–6,Very high,5 or more times,Yoga/Pilates,30–60,Rarely,>3,Paleo,2,Other,Never,No,Apple Watch,Maintain fitness,Other,38.01956512
+55+,Male,Self-employed,199,95,<5,Low,3–4 times,Team sports,>60,Daily,1–2,Keto,3,None,Every few years,No,Apple Watch,Maintain fitness,Other,28.08433211
+55+,Male,Employed part-time,167,82,7–8,Very high,3–4 times,Team sports,>60,Sometimes,2–3,No,3,Asthma,Never,Yes,MyFitnessPal,Maintain fitness,Other,19.23356075
+35–44,Female,Employed full-time,152,60,7–8,High,1–2 times,Walking,<30,Rarely,1–2,Vegetarian,2,None,Annually,No,MyFitnessPal,Maintain fitness,Time,27.68877813
+Under 18,Female,Unemployed,180,74,<5,Very high,1–2 times,Team sports,<30,Sometimes,1–2,Keto,1,Hypertension,Annually,Yes,Apple Watch,Lose weight,Other,33.02366091
+55+,Female,Employed full-time,167,74,7–8,Low,Never,Yoga/Pilates,<30,Rarely,2–3,Keto,2,None,Every few years,Yes,Fitbit,Maintain fitness,Time,23.10843458
+35–44,Male,Unemployed,151,107,>8,Moderate,Never,Walking,>60,Sometimes,2–3,Keto,1,Hypertension,Annually,Yes,Apple Watch,Build muscle,Knowledge,30.40529253
+Under 18,Non-binary,Employed full-time,171,82,5–6,Very high,3–4 times,None,>60,Sometimes,>3,Paleo,More than 3,Diabetes,Only when sick,Yes,Samsung Health,Lose weight,Motivation,31.20256367
+55+,Prefer not to say,Unemployed,188,67,<5,Very high,3–4 times,Walking,>60,Rarely,1–2,Keto,More than 3,Other,Only when sick,No,Samsung Health,Reduce stress,Other,25.97867957
+35–44,Non-binary,Employed full-time,169,53,7–8,High,5 or more times,Team sports,<30,Daily,2–3,Other,2,Heart disease,Only when sick,No,MyFitnessPal,Reduce stress,Motivation,38.29344433
+35–44,Male,Employed full-time,155,103,7–8,Low,5 or more times,Yoga/Pilates,<30,Daily,<1,Other,3,None,Every few years,Yes,Apple Watch,Reduce stress,Other,26.75321258
+25–34,Male,Employed full-time,169,58,<5,Low,5 or more times,Gym workouts,<30,Rarely,<1,Vegan,1,Asthma,Annually,No,MyFitnessPal,Lose weight,Knowledge,26.6727633
+45–54,Prefer not to say,Unemployed,171,94,7–8,Low,Never,Walking,<30,Daily,2–3,No,2,None,Annually,Yes,Other,Lose weight,Time,31.25
+18–24,Male,Unemployed,155,119,>8,Moderate,3–4 times,Yoga/Pilates,>60,Sometimes,1–2,Vegan,More than 3,None,Only when sick,No,MyFitnessPal,Lose weight,Other,15.21092482
+45–54,Male,Employed part-time,196,108,>8,Low,1–2 times,Cycling,>60,Sometimes,>3,Keto,More than 3,Asthma,Only when sick,No,Samsung Health,Improve stamina,Time,19.10009183
+Under 18,Female,Unemployed,193,75,5–6,High,Never,Team sports,>60,Rarely,1–2,No,More than 3,Heart disease,Annually,No,MyFitnessPal,Improve stamina,Other,28.7037037
+45–54,Female,Unemployed,178,115,>8,High,Never,Team sports,30–60,Sometimes,>3,Other,3,Hypertension,Annually,No,Samsung Health,Improve stamina,Time,30.859375
+18–24,Male,Employed full-time,197,71,7–8,Very high,3–4 times,Walking,>60,Rarely,<1,Paleo,3,Other,Every few years,Yes,MyFitnessPal,Lose weight,Time,35.26170799
